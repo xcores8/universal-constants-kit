@@ -1,0 +1,10 @@
+{
+  "name": "universal-constants-kit",
+  "version": "1.0.0",
+  "description": "Modular constants library for file system and network constants, compatible with browser bundlers.",
+  "main": "src/index.js",
+  "type": "module",
+  "keywords": ["constants", "browser", "polyfill", "file system", "network", "modules"],
+  "author": "Gangan Waluh",
+  "license": "MIT"
+}
